@@ -72,7 +72,8 @@ export function usePlayer(media: Ref<HTMLVideoElement | null>, src: string | nul
 
   onMounted(() => {
     // The error may have fired before hydration attached the listener.
-    if (media.value?.error || media.value?.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) fail()
+    // Only `error` is conclusive: a freshly inserted element reports NETWORK_NO_SOURCE until resource selection runs.
+    if (media.value?.error) fail()
     else if (media.value && media.value.readyState >= 1) mediaEvents.loadedmetadata()
   })
   onBeforeUnmount(() => cancelAnimationFrame(frame))

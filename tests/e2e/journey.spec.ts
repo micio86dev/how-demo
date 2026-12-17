@@ -111,3 +111,17 @@ test('direct demo QR routes work without camera access', async ({ page }) => {
   await page.goto('/q/demo')
   await expectPath(page, '/it/home')
 })
+
+test('a video opened from the list uses the real media element', async ({ page }) => {
+  // Keep the request pending: no decode or network error can trigger the fallback,
+  // so this stays valid in browsers without H.264.
+  await page.route('**/media/videos/*.mp4', () => {})
+  await open(page, '/it/videos')
+  await page.getByRole('link', { name: 'Usare il navigatore' }).click()
+  await expectPath(page, '/it/videos/navigation')
+  const player = page.getByRole('group', { name: 'Video: Navigatore' })
+  await expect(player).toBeVisible()
+  await page.waitForTimeout(800)
+  await expect(player).toHaveAttribute('data-mode', 'media')
+  await page.unrouteAll({ behavior: 'ignoreErrors' })
+})
