@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "HOW Help On Wheels"
+  },
+  "lang": {
+    "eyebrow": "Te damos la bienvenida a HOW",
+    "title": "Elige el idioma",
+    "subtitle": "Selecciona un idioma para continuar.",
+    "scan": "Escanea el QR del vehículo"
+  },
+  "welcome": {
+    "title": "Antes de empezar",
+    "warningStrong": "No uses HOW mientras conduces.",
+    "warningText": "Detente en un lugar seguro antes de consultar los contenidos.",
+    "infoStrong": "Solo con fines informativos.",
+    "infoText": "HOW no sustituye al manual de uso, a las instrucciones del fabricante ni al código de circulación.",
+    "continue": "Continuar"
+  },
+  "home": {
+    "title": "¿Cómo puedo ayudarte?",
+    "subtitle": "Elige una opción.",
+    "videos": {
+      "title": "Videotutoriales",
+      "text": "Guías rápidas para usar el vehículo."
+    },
+    "guides": {
+      "title": "Fichas informativas",
+      "text": "Consulta normas prácticas para tu viaje."
+    }
+  },
+  "videos": {
+    "title": "Videotutoriales",
+    "subtitle": "Elige un vídeo."
+  },
+  "guides": {
+    "eyebrow": "Conducir en Italia",
+    "title": "Indicaciones",
+    "subtitle": "Información útil para el viaje.",
+    "noteLabel": "Antes de salir",
+    "noteText": "Comprueba siempre la señalización local y las condiciones del alquiler."
+  },
+  "a11y": {
+    "back": "Atrás",
+    "changeLanguage": "Cambiar idioma",
+    "languages": "Idiomas",
+    "home": "Ir al inicio"
+  },
+  "player": {
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "replay": "Volver a ver",
+    "seek": "Posición en el vídeo",
+    "fullscreen": "Pantalla completa",
+    "label": "Vídeo: {title}",
+    "simulated": "Vista previa de demostración"
+  },
+  "partner": {
+    "reset": "Reiniciar la demo",
+    "backHome": "Volver al inicio"
+  },
+  "scan": {
+    "title": "Escanea el QR",
+    "subtitle": "Enfoca el código QR del vehículo para abrir sus guías.",
+    "start": "Activar la cámara",
+    "openDemo": "Abrir la demo",
+    "scanning": "Enfoca el código QR…",
+    "starting": "Iniciando la cámara…",
+    "retry": "Reintentar",
+    "denied": "Se ha denegado el acceso a la cámara. Puedes autorizarlo en los ajustes del navegador o abrir la demo.",
+    "noCamera": "No se ha encontrado ninguna cámara. Puedes abrir la demo directamente.",
+    "insecure": "La cámara necesita una conexión segura (HTTPS). Puedes abrir la demo directamente.",
+    "unsupported": "Este navegador no admite el escaneo. Puedes abrir la demo directamente.",
+    "failed": "No se ha podido iniciar el escáner. Reinténtalo o abre la demo.",
+    "viewfinder": "Vista previa de la cámara"
+  },
+  "qr": {
+    "opening": "Abriendo la demo…"
+  },
+  "error": {
+    "title": "Página no encontrada",
+    "text": "Esta página no existe en la demo.",
+    "action": "Volver al principio"
+  }
+}

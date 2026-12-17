@@ -1,0 +1,8 @@
+services:
+  how-demo:
+    build: .
+    image: how-demo:local
+    container_name: how-demo
+    ports:
+      - "127.0.0.1:${HOW_DEMO_PORT:-8080}:8080"
+    restart: unless-stopped

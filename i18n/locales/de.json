@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "HOW Help On Wheels"
+  },
+  "lang": {
+    "eyebrow": "Willkommen bei HOW",
+    "title": "Sprache wählen",
+    "subtitle": "Wählen Sie eine Sprache, um fortzufahren.",
+    "scan": "QR-Code des Fahrzeugs scannen"
+  },
+  "welcome": {
+    "title": "Bevor Sie beginnen",
+    "warningStrong": "Nutzen Sie HOW nicht während der Fahrt.",
+    "warningText": "Halten Sie an einem sicheren Ort, bevor Sie die Inhalte ansehen.",
+    "infoStrong": "Nur zur Information.",
+    "infoText": "HOW ersetzt weder die Betriebsanleitung noch die Anweisungen des Herstellers oder die Straßenverkehrsordnung.",
+    "continue": "Weiter"
+  },
+  "home": {
+    "title": "Wie kann ich helfen?",
+    "subtitle": "Wählen Sie eine Option.",
+    "videos": {
+      "title": "Videoanleitungen",
+      "text": "Kurze Anleitungen für das Fahrzeug."
+    },
+    "guides": {
+      "title": "Infoblätter",
+      "text": "Praktische Regeln für Ihre Reise."
+    }
+  },
+  "videos": {
+    "title": "Videoanleitungen",
+    "subtitle": "Wählen Sie ein Video."
+  },
+  "guides": {
+    "eyebrow": "Autofahren in Italien",
+    "title": "Hinweise",
+    "subtitle": "Nützliche Infos für die Reise.",
+    "noteLabel": "Vor der Abfahrt",
+    "noteText": "Prüfen Sie immer die Beschilderung vor Ort und die Mietbedingungen."
+  },
+  "a11y": {
+    "back": "Zurück",
+    "changeLanguage": "Sprache ändern",
+    "languages": "Sprachen",
+    "home": "Zur Startseite"
+  },
+  "player": {
+    "play": "Abspielen",
+    "pause": "Pause",
+    "replay": "Erneut ansehen",
+    "seek": "Position im Video",
+    "fullscreen": "Vollbild",
+    "label": "Video: {title}",
+    "simulated": "Demo-Vorschau"
+  },
+  "partner": {
+    "reset": "Demo neu starten",
+    "backHome": "Zur Startseite"
+  },
+  "scan": {
+    "title": "QR-Code scannen",
+    "subtitle": "Richten Sie die Kamera auf den QR-Code des Fahrzeugs, um die Anleitungen zu öffnen.",
+    "start": "Kamera einschalten",
+    "openDemo": "Demo öffnen",
+    "scanning": "Auf den QR-Code richten…",
+    "starting": "Kamera wird gestartet…",
+    "retry": "Erneut versuchen",
+    "denied": "Der Kamerazugriff wurde abgelehnt. Sie können ihn in den Browsereinstellungen erlauben oder die Demo öffnen.",
+    "noCamera": "Es wurde keine Kamera gefunden. Sie können die Demo direkt öffnen.",
+    "insecure": "Die Kamera benötigt eine sichere Verbindung (HTTPS). Sie können die Demo direkt öffnen.",
+    "unsupported": "Dieser Browser unterstützt das Scannen nicht. Sie können die Demo direkt öffnen.",
+    "failed": "Der Scanner konnte nicht gestartet werden. Versuchen Sie es erneut oder öffnen Sie die Demo.",
+    "viewfinder": "Kameravorschau"
+  },
+  "qr": {
+    "opening": "Demo wird geöffnet…"
+  },
+  "error": {
+    "title": "Seite nicht gefunden",
+    "text": "Diese Seite gibt es in der Demo nicht.",
+    "action": "Zurück zum Anfang"
+  }
+}

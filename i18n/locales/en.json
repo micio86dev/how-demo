@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "HOW Help On Wheels"
+  },
+  "lang": {
+    "eyebrow": "Welcome to HOW",
+    "title": "Choose your language",
+    "subtitle": "Select a language to continue.",
+    "scan": "Scan the vehicle QR code"
+  },
+  "welcome": {
+    "title": "Before you start",
+    "warningStrong": "Do not use HOW while driving.",
+    "warningText": "Stop in a safe place before viewing the content.",
+    "infoStrong": "For information only.",
+    "infoText": "HOW does not replace the owner's manual, the manufacturer's instructions or the Highway Code.",
+    "continue": "Continue"
+  },
+  "home": {
+    "title": "How can I help you?",
+    "subtitle": "Choose an option.",
+    "videos": {
+      "title": "Video tutorials",
+      "text": "Quick guides to using the vehicle."
+    },
+    "guides": {
+      "title": "Information sheets",
+      "text": "Practical rules for your trip."
+    }
+  },
+  "videos": {
+    "title": "Video tutorials",
+    "subtitle": "Choose a video."
+  },
+  "guides": {
+    "eyebrow": "Driving in Italy",
+    "title": "Guidance",
+    "subtitle": "Useful information for your trip.",
+    "noteLabel": "Before you set off",
+    "noteText": "Always check local signs and your rental terms."
+  },
+  "a11y": {
+    "back": "Back",
+    "changeLanguage": "Change language",
+    "languages": "Languages",
+    "home": "Go to home"
+  },
+  "player": {
+    "play": "Play",
+    "pause": "Pause",
+    "replay": "Watch again",
+    "seek": "Video position",
+    "fullscreen": "Full screen",
+    "label": "Video: {title}",
+    "simulated": "Demo preview"
+  },
+  "partner": {
+    "reset": "Restart the demo",
+    "backHome": "Back to home"
+  },
+  "scan": {
+    "title": "Scan the QR code",
+    "subtitle": "Point the camera at the vehicle QR code to open its guides.",
+    "start": "Turn on the camera",
+    "openDemo": "Open demo",
+    "scanning": "Point at the QR code…",
+    "starting": "Starting the camera…",
+    "retry": "Try again",
+    "denied": "Camera access was denied. You can allow it in your browser settings or open the demo.",
+    "noCamera": "No camera was found. You can open the demo directly.",
+    "insecure": "The camera needs a secure connection (HTTPS). You can open the demo directly.",
+    "unsupported": "This browser does not support scanning. You can open the demo directly.",
+    "failed": "The scanner could not start. Try again or open the demo.",
+    "viewfinder": "Camera preview"
+  },
+  "qr": {
+    "opening": "Opening the demo…"
+  },
+  "error": {
+    "title": "Page not found",
+    "text": "This page does not exist in the demo.",
+    "action": "Back to the start"
+  }
+}

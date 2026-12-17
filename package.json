@@ -1,0 +1,34 @@
+{
+  "name": "how-demo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "node scripts/serve-static.mjs",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "test:e2e": "nuxt generate && playwright test",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@nuxtjs/i18n": "10.8.0",
+    "barcode-detector": "3.2.6",
+    "nuxt": "4.7.1",
+    "zxing-wasm": "3.1.9"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "1.17.0",
+    "@playwright/test": "1.66.0",
+    "eslint": "^9.39.0",
+    "typescript": "~5.9.3",
+    "vitest": "5.1.2",
+    "vue-tsc": "3.4.3"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "HOW Help On Wheels"
+  },
+  "lang": {
+    "eyebrow": "Bienvenue sur HOW",
+    "title": "Choisissez la langue",
+    "subtitle": "Sélectionnez une langue pour continuer.",
+    "scan": "Scanner le QR du véhicule"
+  },
+  "welcome": {
+    "title": "Avant de commencer",
+    "warningStrong": "N’utilisez pas HOW en conduisant.",
+    "warningText": "Arrêtez-vous dans un endroit sûr avant de consulter les contenus.",
+    "infoStrong": "À titre informatif uniquement.",
+    "infoText": "HOW ne remplace ni le manuel d’utilisation, ni les instructions du constructeur, ni le Code de la route.",
+    "continue": "Continuer"
+  },
+  "home": {
+    "title": "Comment puis-je vous aider ?",
+    "subtitle": "Choisissez une option.",
+    "videos": {
+      "title": "Tutoriels vidéo",
+      "text": "Guides rapides pour utiliser le véhicule."
+    },
+    "guides": {
+      "title": "Fiches pratiques",
+      "text": "Les règles pratiques pour votre voyage."
+    }
+  },
+  "videos": {
+    "title": "Tutoriels vidéo",
+    "subtitle": "Choisissez une vidéo."
+  },
+  "guides": {
+    "eyebrow": "Conduire en Italie",
+    "title": "Conseils",
+    "subtitle": "Informations utiles pour le voyage.",
+    "noteLabel": "Avant de partir",
+    "noteText": "Vérifiez toujours la signalisation locale et les conditions de location."
+  },
+  "a11y": {
+    "back": "Retour",
+    "changeLanguage": "Changer de langue",
+    "languages": "Langues",
+    "home": "Aller à l’accueil"
+  },
+  "player": {
+    "play": "Lire",
+    "pause": "Pause",
+    "replay": "Revoir",
+    "seek": "Position dans la vidéo",
+    "fullscreen": "Plein écran",
+    "label": "Vidéo : {title}",
+    "simulated": "Aperçu de démonstration"
+  },
+  "partner": {
+    "reset": "Recommencer la démo",
+    "backHome": "Retour à l’accueil"
+  },
+  "scan": {
+    "title": "Scanner le QR",
+    "subtitle": "Visez le code QR du véhicule pour ouvrir ses guides.",
+    "start": "Activer la caméra",
+    "openDemo": "Ouvrir la démo",
+    "scanning": "Visez le code QR…",
+    "starting": "Démarrage de la caméra…",
+    "retry": "Réessayer",
+    "denied": "L’accès à la caméra a été refusé. Vous pouvez l’autoriser dans les réglages du navigateur ou ouvrir la démo.",
+    "noCamera": "Aucune caméra n’a été trouvée. Vous pouvez ouvrir la démo directement.",
+    "insecure": "La caméra nécessite une connexion sécurisée (HTTPS). Vous pouvez ouvrir la démo directement.",
+    "unsupported": "Ce navigateur ne prend pas en charge le scan. Vous pouvez ouvrir la démo directement.",
+    "failed": "Le scanner n’a pas pu démarrer. Réessayez ou ouvrez la démo.",
+    "viewfinder": "Aperçu de la caméra"
+  },
+  "qr": {
+    "opening": "Ouverture de la démo…"
+  },
+  "error": {
+    "title": "Page introuvable",
+    "text": "Cette page n’existe pas dans la démo.",
+    "action": "Retour au début"
+  }
+}
